@@ -93,7 +93,7 @@ Yes. RbxTool performs **zero memory injection**, does not patch game executables
 Yes. Selecting the *Competitive* profile and switching the rendering backend to DirectX 10 significantly lowers GPU overhead on integrated graphics chips.
 
 **Why does Windows SmartScreen appear when launching the `.exe`?**  
-Because RbxTool is an independent freeware utility distributed without a commercial EV code-signing certificate. Always verify that you downloaded the file directly from the official [GitHub Releases](https://github.com/atharvamali54-sudo/Roblox-Performance-Booster-2026/releases) of this repository.
+Because RbxTool is an independent freeware utility distributed without a commercial EV code-signing certificate. Always verify that you downloaded the file directly from the official [GitHub Releases](https://github.com/Grindthestack/Roblox-Performance-Booster/releases) of this repository.
 
 ---
 
